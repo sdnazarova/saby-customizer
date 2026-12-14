@@ -26,7 +26,7 @@
 
 <img src="newyear_2026/src-img/Kassandra_Punk.png" alt="Leafs" width="250">
 
-Кассанда в лимонаде [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026SABY-NewYear-Kassandra-Champagne.user.js)
+Кассанда в лимонаде [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Champagne.user.js)
 
 <img src="newyear_2026/src-img/Kassandra_Champagne.png" alt="Tea" width="250">
 
