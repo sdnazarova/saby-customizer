@@ -4,10 +4,11 @@
 // @version       1.0.2
 // @author        ArinaIvanova aa.ivanova3@tensor.ru
 // @description   Персональная настройка saby приложений для решения повседневных задач, и не только...
-// @include       https://online.sbis.ru/*
-// @include       https://online.saby.ru/*
+// @include       https://*.sbis.ru/*
+// @include       https://*.saby.ru/*
 // @include       https://new-edu.saby.ru/
 // @include       https://fix-new-edu.saby.ru/
+// @include       https://dev-new-edu.saby.ru/
 // @run-at        document-end
 // @grant         unsafeWindow
 // @noframes

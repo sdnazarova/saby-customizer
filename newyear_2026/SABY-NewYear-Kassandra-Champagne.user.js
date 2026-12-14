@@ -8,6 +8,7 @@
 // @include       https://*.saby.ru/*
 // @include       https://new-edu.saby.ru/
 // @include       https://fix-new-edu.saby.ru/
+// @include       https://dev-new-edu.saby.ru/
 // @run-at        document-end
 // @grant         unsafeWindow
 // @noframes
