@@ -12,28 +12,24 @@
 <img src="autumn_2026/src-img/lotus_button.svg" alt="Lotus" width="250">
 
 
-#### Осенняя тема 
+#### Новогодняя тема 
 
-Иннокентий на хэллоуин [установить](https://github.com/sdnazarova/saby-customizer/raw/main/autumn_2026/SABY-Autumn-Innokentiy-halloween-static.user.js)
+Иннокентий на хэллоуин [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Say.user.js)
 
-<img src="autumn_2026/src-img/Innokentiy_halloween.png" alt="Halloween" width="250">
+<img src="newyear_2026/src-img/Kassandra_Say.png" alt="Halloween" width="250">
 
-Иннокентий Дракула [установить](https://github.com/sdnazarova/saby-customizer/raw/main/autumn_2026/SABY-Autumn-Innokentiy-dracula-static.user.js)
+Иннокентий Дракула [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Garland.user.js)
 
-<img src="autumn_2026/src-img/Innokentiy_dracula.svg" alt="Dracula" width="250">
+<img src="newyear_2026/src-img/Kassandra_Garland.svg" alt="Dracula" width="250">
 
-Иннокентий в листьях [установить](https://github.com/sdnazarova/saby-customizer/raw/main/autumn_2026/SABY-Autumn-Innokentiy-leafs-static.user.js)
+Иннокентий в листьях [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Punk-static.user.js)
 
-<img src="autumn_2026/src-img/Innokentiy_leafs.png" alt="Leafs" width="250">
+<img src="newyear_2026/src-img/Kassandra_Punk.png" alt="Leafs" width="250">
 
-Иннокентий c чаем [установить](https://github.com/sdnazarova/saby-customizer/raw/main/autumn_2026/SABY-Autumn-Innokentiy-tea-static.user.js)
+Иннокентий c чаем [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026SABY-NewYear-Kassandra-Champagne.user.js)
 
-<img src="autumn_2026/src-img/Innokentiy_tea.png" alt="Tea" width="250">
+<img src="newyear_2026/src-img/Kassandra_Champagne.png" alt="Tea" width="250">
 
-Иннокентий c зонтиком [установить](https://github.com/sdnazarova/saby-customizer/raw/main/autumn_2026/SABY-Autumn-Innokentiy-umbrella-static.user.js)
+Иннокентий преподает [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Teacher-static.user.js)
 
-<img src="autumn_2026/src-img/Innokentiy_umbrella.png" alt="Umbrella" width="250">
-
-Иннокентий преподает [установить](https://github.com/sdnazarova/saby-customizer/raw/main/autumn_2026/SABY-Autumn-Innokentiy-teacher-static.user.js)
-
-<img src="autumn_2026/src-img/Innokentiy_teacher.png" alt="Teacher" width="250">
+<img src="newyear_2026/src-img/Kassandra_Teacher.png" alt="Teacher" width="250">
