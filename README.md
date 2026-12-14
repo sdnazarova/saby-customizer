@@ -14,22 +14,22 @@
 
 #### Новогодняя тема 
 
-Иннокентий на хэллоуин [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Say.user.js)
+Кассандра - Ни бе, ни ме [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Say.user.js)
 
 <img src="newyear_2026/src-img/Kassandra_Say.png" alt="Halloween" width="250">
 
-Иннокентий Дракула [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Garland.user.js)
+Кассандра в гирлянде [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Garland.user.js)
 
-<img src="newyear_2026/src-img/Kassandra_Garland.svg" alt="Dracula" width="250">
+<img src="newyear_2026/src-img/Kassandra_Garland.png" alt="Dracula" width="250">
 
-Иннокентий в листьях [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Punk-static.user.js)
+Кассандра - Пуньк [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Punk-static.user.js)
 
 <img src="newyear_2026/src-img/Kassandra_Punk.png" alt="Leafs" width="250">
 
-Иннокентий c чаем [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026SABY-NewYear-Kassandra-Champagne.user.js)
+Кассанда в лимонаде [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026SABY-NewYear-Kassandra-Champagne.user.js)
 
 <img src="newyear_2026/src-img/Kassandra_Champagne.png" alt="Tea" width="250">
 
-Иннокентий преподает [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Teacher-static.user.js)
+Кассандра - лечу учить [установить](https://github.com/sdnazarova/saby-customizer/raw/main/newyear_2026/SABY-NewYear-Kassandra-Teacher-static.user.js)
 
 <img src="newyear_2026/src-img/Kassandra_Teacher.png" alt="Teacher" width="250">
